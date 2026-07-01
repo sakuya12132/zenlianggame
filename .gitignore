@@ -1,0 +1,11 @@
+# Godot 4+ specific ignores
+.godot/             # Godot项目缓存
+/android/
+.import/          # 导入资源的缓存文件
+       
+*.import          # 单个资源的导入缓存
+export.cfg        # 导出配置（若不同设备导出路径不同需忽略）
+export_presets.cfg# 导出预设（可选忽略）
+.DS_Store         # Mac系统文件
+Thumbs.db         # Windows系统文件
+user.cfg          # 本地用户设置
